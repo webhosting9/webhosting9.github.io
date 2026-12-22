@@ -65,8 +65,6 @@ $(function () {
 
     if (tab === "quiz" && !quizDeck.length) startQuiz();
     if (tab === "flash") renderFlash();
-
-    window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
   $("[data-tab]").on("click", function () {
